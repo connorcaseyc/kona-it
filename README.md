@@ -19,7 +19,7 @@ kona-website/
   styles/styles.css All styles
   js/site.js        Mobile menu toggle, footer year
   js/contact-form.js Contact form, sent through Formspree
-  assets/           Logos, favicon, photos
+  assets/           Logos, favicon, photos (sources in assets/PHOTO-CREDITS.md)
 ```
 
 The header and footer are repeated in each page. If you change one, change the other.
