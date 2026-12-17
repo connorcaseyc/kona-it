@@ -1,15 +1,17 @@
 // js/contact-form.js — contact form handling
 //
-// For now the form opens the visitor's email app with the message pre-filled,
-// addressed to the form's data-recipient. Once we pick a host we can swap this
-// for a form service (e.g. Formspree, Netlify Forms) so messages send directly.
+// The form posts to Formspree (https://formspree.io), which emails each message
+// to the address set on the Formspree form. To connect it, replace
+// {{FORMSPREE_FORM_ID}} in index.html with the form's ID (the part after /f/).
+// Without JavaScript the form still works: it posts to Formspree directly.
 
 const form = document.getElementById('contact-form');
 
 if (form) {
 	const status = form.querySelector('.form-status');
+	const button = form.querySelector('button[type="submit"]');
 
-	form.addEventListener('submit', (event) => {
+	form.addEventListener('submit', async (event) => {
 		event.preventDefault();
 		status.textContent = '';
 
@@ -18,29 +20,27 @@ if (form) {
 			return;
 		}
 
-		const recipient = form.dataset.recipient || '';
-		if (!recipient.includes('@') || recipient.includes('{{')) {
+		if (form.action.includes('%7B%7B') || form.action.includes('{{')) {
 			status.textContent = 'This form is not connected yet. Please call or email us directly.';
 			return;
 		}
 
-		const data = new FormData(form);
-		const name = data.get('name').trim();
-		const lines = [
-			data.get('message').trim(),
-			'',
-			'---',
-			`Name: ${name}`,
-			`Company: ${data.get('company').trim() || '-'}`,
-			`Email: ${data.get('email').trim()}`,
-			`Phone: ${data.get('phone').trim() || '-'}`,
-		];
+		button.disabled = true;
+		status.textContent = 'Sending…';
 
-		const subject = `Website inquiry from ${name}`;
-		window.location.href =
-			`mailto:${recipient}?subject=${encodeURIComponent(subject)}` +
-			`&body=${encodeURIComponent(lines.join('\n'))}`;
-
-		status.textContent = 'Opening your email app. If nothing happens, email us at ' + recipient + '.';
+		try {
+			const response = await fetch(form.action, {
+				method: 'POST',
+				body: new FormData(form),
+				headers: { Accept: 'application/json' },
+			});
+			if (!response.ok) throw new Error(`Formspree returned ${response.status}`);
+			form.reset();
+			status.textContent = 'Thanks! Your message was sent. We’ll be in touch soon.';
+		} catch {
+			status.textContent = 'Sorry, your message didn’t send. Please call or email us directly.';
+		} finally {
+			button.disabled = false;
+		}
 	});
 }

@@ -306,6 +306,11 @@ a:hover {
 	padding: 5rem 0;
 }
 
+/* Keep anchored sections clear of the sticky header */
+.section[id] {
+	scroll-margin-top: 72px;
+}
+
 .section-alt {
 	background: var(--paper-alt);
 }
@@ -390,8 +395,7 @@ a:hover {
 	padding: 1.25rem 1.5rem 1.5rem;
 }
 
-.card-body p {
-	color: var(--ink-soft);
+.card-body h3 {
 	margin: 0;
 }
 
@@ -484,6 +488,11 @@ a:hover {
 	background: var(--paper-alt);
 	border-radius: var(--radius);
 	padding: 2rem;
+}
+
+.section-alt .contact-card {
+	background: var(--paper);
+	border: 1px solid var(--line);
 }
 
 .contact-card dl {
@@ -586,7 +595,7 @@ a:hover {
 
 .footer-grid {
 	display: grid;
-	grid-template-columns: 2fr 1fr 1fr;
+	grid-template-columns: 2fr 1fr;
 	gap: 2rem;
 }
 

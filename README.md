@@ -14,16 +14,15 @@ python3 -m http.server 8000
 
 ```
 kona-website/
-  index.html        Home (hero, intro, services, who we serve, call to action)
-  about.html        About (story, approach, team)
-  contact.html      Contact (direct contact details + message form)
+  index.html        The site: hero, intro, services, who we serve, contact form
+  about.html        About (story, approach, team). Hidden: nothing links to it for now
   styles/styles.css All styles
   js/site.js        Mobile menu toggle, footer year
-  js/contact-form.js Contact form (opens the visitor's email app until we pick a form service)
+  js/contact-form.js Contact form, sent through Formspree
   assets/           Logos, favicon, photos
 ```
 
-The header and footer are repeated in each page. If you change one, change all three.
+The header and footer are repeated in each page. If you change one, change the other.
 
 ## Filling in content
 
@@ -37,3 +36,14 @@ To see what's still missing:
 ```sh
 grep -rn "{{" kona-website --include=*.html
 ```
+
+## Contact form (Formspree)
+
+The form on the home page posts to [Formspree](https://formspree.io), which emails each message on. To connect it:
+
+1. Once the business email exists, sign up for Formspree with it (the free plan allows 50 messages a month).
+2. Create a form. Formspree gives it an endpoint like `https://formspree.io/f/abcdwxyz`.
+3. Replace `{{FORMSPREE_FORM_ID}}` in `index.html` with the ID (`abcdwxyz`).
+4. Send a test message from the live site and confirm it in Formspree.
+
+Until then, submitting the form shows a "not connected yet" message.
