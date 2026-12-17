@@ -1,220 +1,228 @@
-<!-- index.html -->
-
-<!-- 
-
-	TO DO:
-	- Thumbnail in favicon
-
--->
-
 <!doctype html>
+<!-- Placeholders ({{TOKEN}} and CONTENT: KEY comments) are explained in README.md -->
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Describe your page here" />
-		<title>KONA IT Advisors</title>
-		<link rel="stylesheet" href="styles/styles.css" />
+		<!-- CONTENT: SEO_DESCRIPTION -->
+		<meta
+			name="description"
+			content="KONA IT Advisors helps small and medium-sized businesses make smart, vendor-neutral technology decisions."
+		/>
+		<title>KONA IT Advisors | IT Consulting for Small &amp; Medium Businesses</title>
+		<link rel="icon" type="image/png" href="assets/favicon.png" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
-			href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+			href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
 			rel="stylesheet"
 		/>
-		<link
-			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-			rel="stylesheet"
-			integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-			crossorigin="anonymous"
-		/>
-		<script src="js/main.js" defer></script>
-		<script
-			src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1"
-			type="module"
-		></script>
+		<link rel="stylesheet" href="styles/styles.css" />
+		<script src="js/site.js" defer></script>
 	</head>
 	<body>
-		<div id="home-primary-container">
-			<div id="navbar">
-				<nav>
-					<div id="nav-container">
-						<div id="logo">
-							<img
-								src="./assets/black-wide-white-bg.PNG"
-								alt="KONA-logo"
-							/>
-						</div>
-						<div id="nav-links">
-							<ul>
-								<li><a href="./index.html">Home</a></li>
-								<li><a href="./pages/contact.html">Contact</a></li>
-								<li><a href="./pages/about.html">About</a></li>
-							</ul>
+		<a class="skip-link" href="#main">Skip to content</a>
+
+		<header class="site-header">
+			<nav class="nav container" aria-label="Main">
+				<a class="nav-logo" href="index.html">
+					<img src="assets/logo-wide.png" alt="KONA IT Advisors home" width="600" height="129" />
+				</a>
+				<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+					<span class="nav-toggle-bar"></span>
+					<span class="nav-toggle-bar"></span>
+					<span class="nav-toggle-bar"></span>
+				</button>
+				<ul class="nav-links" id="nav-links">
+					<li><a href="index.html" aria-current="page">Home</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main id="main">
+			<section class="hero">
+				<img class="hero-image" src="assets/ocean.avif" alt="" />
+				<div class="container">
+					<div class="hero-content">
+						<h1>KONA IT ADVISORS</h1>
+						<!-- CONTENT: HERO_TAGLINE -->
+						<p class="hero-tagline">IT is not just about surfing the web.</p>
+						<!-- CONTENT: HERO_SUBHEAD -->
+						<p class="hero-sub">
+							Let us help you make the best IT decisions for your business.
+						</p>
+						<div class="hero-actions">
+							<a class="btn btn-light" href="contact.html">Schedule a Consultation</a>
+							<a class="btn btn-outline-light" href="#services">Our Services</a>
 						</div>
 					</div>
-				</nav>
-			</div>
+				</div>
+			</section>
 
-			<div id="home-page-content-container">
-				<header>
-					<div id="header-stack">
-						<div id="header-image">
-							<img src="./assets/ocean.avif" alt="ocean view" />
-						</div>
-
-						<div id="header-text-overlay">
-							<h1 id="main-header-text">KONA IT ADVISORS</h1>
-							<h3>IT is not just about surfing the web.</h3>
-							<h3>
-								Let us enable you to make the best IT decisions for your
-								business.
-							</h3>
-						</div>
+			<section class="section">
+				<div class="container split">
+					<div>
+						<span class="eyebrow">Who we are</span>
+						<!-- CONTENT: HOME_INTRO -->
+						<h2>Technology advice you can trust</h2>
+						<p>
+							KONA IT Advisors is an IT consulting firm dedicated to helping small and
+							medium-sized businesses make informed technology decisions. We work closely with
+							you to understand your needs and challenges, then recommend solutions that drive
+							growth and efficiency.
+						</p>
+						<a class="btn" href="about.html">About Us</a>
 					</div>
-				</header>
+					<div>
+						<!-- CONTENT: HOME_WHY_US -->
+						<ul class="check-list">
+							<li>
+								<strong>Vendor-neutral advice</strong>
+								We recommend what fits your business, not what pays us the most.
+							</li>
+							<li>
+								<strong>One point of contact</strong>
+								A single trusted advisor across phones, internet, cloud, and security.
+							</li>
+							<li>
+								<strong>Support after the sale</strong>
+								We stay involved through rollout and beyond.
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
 
-				<main>
-					<div id="home-page-content">
-						<div id="quick-intro">
-							<h3>Who are Kona IT Advisors?</h3>
-							<p>
-								KONA IT Advisors is an IT consulting firm dedicated to
-								helping small and medium-sized businesses make informed
-								technology decisions. Our team of experienced
-								professionals works closely with clients to understand
-								their unique needs and challenges, providing tailored
-								solutions that drive growth and efficiency.
-							</p>
-							<button type="button" class="btn btn-dark">
-								About Us
-							</button>
-						</div>
-
-						<div id="key-services">
-							<h3 class="text-center mb-4">Our Key Services</h3>
-							<div class="row row-cols-1 row-cols-md-3 g-4">
-								<div class="col">
-									<div class="card h-100">
-										<div class="card-body">
-											<h5 class="card-title">
-												Software as a Service (SaaS)
-											</h5>
-										</div>
-										<img
-											src="./assets/saas.jpg"
-											alt="IT Strategy"
-											class="card-img-bottom card-image"
-										/>
-									</div>
-								</div>
-								<div class="col">
-									<div class="card h-100">
-										<div class="card-body">
-											<h5 class="card-title">
-												Communication as a Service (CaaS)
-											</h5>
-										</div>
-										<img
-											src="./assets/caas.jpeg"
-											alt="Cybersecurity"
-											class="card-img-bottom card-image"
-										/>
-									</div>
-								</div>
-								<div class="col">
-									<div class="card h-100">
-										<div class="card-body">
-											<h5 class="card-title">Security</h5>
-										</div>
-										<img
-											src="./assets/security.jpg"
-											alt="Cloud Services"
-											class="card-img-bottom card-image"
-										/>
-									</div>
-								</div>
-								<div class="col">
-									<div class="card h-100">
-										<div class="card-body">
-											<h5 class="card-title">
-												Cloud Services
-											</h5>
-										</div>
-										<img
-											src="./assets/cloud.jpg"
-											alt="Network Infrastructure"
-											class="card-img-bottom card-image"
-										/>
-									</div>
-								</div>
-								<div class="col">
-									<div class="card h-100">
-										<div class="card-body">
-											<h5 class="card-title">
-												Connectivity Solutions
-											</h5>
-										</div>
-										<img
-											src="./assets/connect.jpg"
-											alt="Data Backup"
-											class="card-img-bottom card-image"
-										/>
-									</div>
-								</div>
-								<div class="col">
-									<div class="card h-100">
-										<div class="card-body">
-											<h5 class="card-title">Managed & Professional Services</h5>
-										</div>
-										<img
-											src="./assets/pro-serv.jpg"
-											alt="IT Support"
-											class="card-img-bottom card-image"
-										/>
-									</div>
-								</div>
+			<section class="section section-alt" id="services">
+				<div class="container">
+					<div class="section-intro">
+						<span class="eyebrow">What we do</span>
+						<h2>Our key services</h2>
+						<!-- CONTENT: SERVICES_INTRO -->
+						<p>
+							From day-to-day software to the network that connects it all, we help you choose,
+							implement, and manage the right technology.
+						</p>
+					</div>
+					<ul class="card-grid">
+						<li class="card">
+							<img src="assets/saas.jpg" alt="" loading="lazy" />
+							<div class="card-body">
+								<!-- CONTENT: SERVICE_1 -->
+								<h3>Software as a Service (SaaS)</h3>
+								<p>Pick, roll out, and manage the cloud apps your team relies on every day.</p>
 							</div>
-						</div>
+						</li>
+						<li class="card">
+							<img src="assets/caas.jpeg" alt="" loading="lazy" />
+							<div class="card-body">
+								<!-- CONTENT: SERVICE_2 -->
+								<h3>Communication as a Service (CaaS)</h3>
+								<p>Modern phone, video, and messaging systems that work from anywhere.</p>
+							</div>
+						</li>
+						<li class="card">
+							<img src="assets/security.jpg" alt="" loading="lazy" />
+							<div class="card-body">
+								<!-- CONTENT: SERVICE_3 -->
+								<h3>Security</h3>
+								<p>Protect your data, devices, and people with layered security solutions.</p>
+							</div>
+						</li>
+						<li class="card">
+							<img src="assets/cloud.jpg" alt="" loading="lazy" />
+							<div class="card-body">
+								<!-- CONTENT: SERVICE_4 -->
+								<h3>Cloud Services</h3>
+								<p>Move to the cloud with a plan, and keep costs and performance in check.</p>
+							</div>
+						</li>
+						<li class="card">
+							<img src="assets/connect.jpg" alt="" loading="lazy" />
+							<div class="card-body">
+								<!-- CONTENT: SERVICE_5 -->
+								<h3>Connectivity Solutions</h3>
+								<p>Reliable internet, networking, and backup connections for every location.</p>
+							</div>
+						</li>
+						<li class="card">
+							<img src="assets/pro-serv.jpg" alt="" loading="lazy" />
+							<div class="card-body">
+								<!-- CONTENT: SERVICE_6 -->
+								<h3>Managed &amp; Professional Services</h3>
+								<p>Hands-on project help and ongoing management, so your team can focus on work.</p>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</section>
 
-						<div id="who-we-serve">
-							<h3>Who We Serve</h3>
-							<p>
-								We specialize in serving small to medium-sized
-								businesses across various industries, including
-								healthcare, financial services, retail, and
-								manufacturing. Our clients range from startups to
-								established enterprises looking to optimize their IT
-								infrastructure and operations.
-							</p>
-						</div>
-
-						<div id="call-to-action">
-							<h3>Ready to Transform Your Business?</h3>
-							<p>
-								Contact KONA IT Advisors today to schedule a
-								consultation and discover how we can help your business
-								thrive in the digital age.
-							</p>
-						</div>
-
-						<div id="contact-us-now">
-							<h3>Contact Us</h3>
-							<button type="button" class="btn btn-dark">
-								Contact Us
-							</button>
-						</div>
+			<section class="section">
+				<div class="container">
+					<div class="section-intro">
+						<span class="eyebrow">Who we serve</span>
+						<h2>Built for growing businesses</h2>
+						<!-- CONTENT: WHO_WE_SERVE -->
+						<p>
+							We serve small to medium-sized businesses across many industries, from startups to
+							established companies looking to get more out of their IT.
+						</p>
+						<!-- CONTENT: INDUSTRIES -->
+						<ul class="pill-list">
+							<li>Healthcare</li>
+							<li>Financial services</li>
+							<li>Retail</li>
+							<li>Manufacturing</li>
+						</ul>
 					</div>
-				</main>
-			</div>
+				</div>
+			</section>
 
-			<div id="footer-container">
-				<footer>
-					<span>
-						Kona IT Advisors
-						<small>&copy; 2026</small>
-					</span>
-				</footer>
+			<section class="section section-dark text-center">
+				<div class="container">
+					<div class="section-intro">
+						<!-- CONTENT: CTA -->
+						<h2>Ready to transform your business?</h2>
+						<p>
+							Contact KONA IT Advisors to schedule a free consultation and find out how we can
+							help your business thrive.
+						</p>
+					</div>
+					<a class="btn btn-light" href="contact.html">Contact Us</a>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<div class="footer-grid">
+					<div>
+						<h2>KONA IT Advisors</h2>
+						<!-- CONTENT: FOOTER_BLURB -->
+						<p>Independent IT advice for small and medium-sized businesses.</p>
+					</div>
+					<div>
+						<h2>Pages</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About</a></li>
+							<li><a href="contact.html">Contact</a></li>
+						</ul>
+					</div>
+					<div>
+						<h2>Get in touch</h2>
+						<ul>
+							<li><a href="tel:{{CONTACT_PHONE}}">{{CONTACT_PHONE}}</a></li>
+							<li><a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					&copy; <span data-year>2026</span> KONA IT Advisors. All rights reserved.
+				</div>
 			</div>
-		</div>
+		</footer>
 	</body>
 </html>

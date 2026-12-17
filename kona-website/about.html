@@ -1,0 +1,151 @@
+<!doctype html>
+<!-- Placeholders ({{TOKEN}} and CONTENT: KEY comments) are explained in README.md -->
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Meet KONA IT Advisors, an independent IT consulting firm for small and medium-sized businesses." />
+		<title>About | KONA IT Advisors</title>
+		<link rel="icon" type="image/png" href="assets/favicon.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles/styles.css" />
+		<script src="js/site.js" defer></script>
+	</head>
+	<body>
+		<a class="skip-link" href="#main">Skip to content</a>
+
+		<header class="site-header">
+			<nav class="nav container" aria-label="Main">
+				<a class="nav-logo" href="index.html">
+					<img src="assets/logo-wide.png" alt="KONA IT Advisors home" width="600" height="129" />
+				</a>
+				<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+					<span class="nav-toggle-bar"></span>
+					<span class="nav-toggle-bar"></span>
+					<span class="nav-toggle-bar"></span>
+				</button>
+				<ul class="nav-links" id="nav-links">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about.html" aria-current="page">About</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main id="main">
+			<section class="page-hero">
+				<div class="container">
+					<span class="eyebrow">About us</span>
+					<h1>Who we are</h1>
+					<!-- CONTENT: ABOUT_LEAD -->
+					<p>A local, independent IT advisory firm that puts your business first.</p>
+				</div>
+			</section>
+
+			<section class="section">
+				<div class="container split">
+					<div>
+						<span class="eyebrow">Our story</span>
+						<h2>What is KONA IT Advisors?</h2>
+						<!-- CONTENT: ABOUT_STORY -->
+						<p>
+							KONA IT Advisors is an IT consulting firm dedicated to helping small and
+							medium-sized businesses make informed technology decisions. We work closely with
+							clients to understand their unique needs and challenges, then provide tailored
+							solutions that drive growth and efficiency.
+						</p>
+						<p>{{ABOUT_STORY_EXTRA}}</p>
+					</div>
+					<div>
+						<span class="eyebrow">How we work</span>
+						<!-- CONTENT: ABOUT_APPROACH -->
+						<ul class="check-list">
+							<li>
+								<strong>Listen first</strong>
+								We learn how your business runs before recommending anything.
+							</li>
+							<li>
+								<strong>Recommend options</strong>
+								We compare providers side by side and explain the trade-offs in plain English.
+							</li>
+							<li>
+								<strong>Stay with you</strong>
+								We help with rollout, then remain your go-to contact as needs change.
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<section class="section section-alt">
+				<div class="container">
+					<div class="section-intro">
+						<span class="eyebrow">Our team</span>
+						<h2>Meet the people behind KONA</h2>
+					</div>
+					<div class="team-grid">
+						<!-- CONTENT: TEAM_1 -->
+						<article class="team-member">
+							<img src="assets/team-placeholder.svg" alt="{{TEAM_1_NAME}}" loading="lazy" />
+							<h3>{{TEAM_1_NAME}}</h3>
+							<p class="team-role">{{TEAM_1_TITLE}}</p>
+							<p>{{TEAM_1_BIO}}</p>
+						</article>
+						<!-- CONTENT: TEAM_2 (delete this article if not needed) -->
+						<article class="team-member">
+							<img src="assets/team-placeholder.svg" alt="{{TEAM_2_NAME}}" loading="lazy" />
+							<h3>{{TEAM_2_NAME}}</h3>
+							<p class="team-role">{{TEAM_2_TITLE}}</p>
+							<p>{{TEAM_2_BIO}}</p>
+						</article>
+					</div>
+				</div>
+			</section>
+
+			<section class="section section-dark text-center">
+				<div class="container">
+					<div class="section-intro">
+						<h2>Let&rsquo;s talk about your IT</h2>
+						<p>Tell us where you are today and where you want to be. We&rsquo;ll take it from there.</p>
+					</div>
+					<a class="btn btn-light" href="contact.html">Contact Us</a>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<div class="footer-grid">
+					<div>
+						<h2>KONA IT Advisors</h2>
+						<!-- CONTENT: FOOTER_BLURB -->
+						<p>Independent IT advice for small and medium-sized businesses.</p>
+					</div>
+					<div>
+						<h2>Pages</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="about.html">About</a></li>
+							<li><a href="contact.html">Contact</a></li>
+						</ul>
+					</div>
+					<div>
+						<h2>Get in touch</h2>
+						<ul>
+							<li><a href="tel:{{CONTACT_PHONE}}">{{CONTACT_PHONE}}</a></li>
+							<li><a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer-bottom">
+					&copy; <span data-year>2026</span> KONA IT Advisors. All rights reserved.
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>
